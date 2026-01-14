@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# VGGT模型缓存
+.cache/
+huggingface/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# 输出文件
+*.ply
+temp_*.jpg
+output_*.jpg
+depth_output_*.png
+original_*.png
+pointcloud_*.ply
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node.js
+node_modules/
+web/frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (IMPORTANT: never commit these)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
+*.tmp
+*.temp
